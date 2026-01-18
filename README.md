@@ -37,3 +37,4 @@ The site is hosted via GitHub Pages:
 https://zakdev12312.github.io/ClearTech
 (Soon to be on a subdomain)
    
+*ClearTech by Vectura One*
