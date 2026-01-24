@@ -6,7 +6,7 @@ This repository contains the full source code for the site, which is hosted on G
 
 ## 🚀 Features
 
-- Minimal, clean design
+- Minimal, editorial minimalism design language
 - Mobile-friendly layout
 - Smooth navigation
 - Fully customizable
@@ -17,6 +17,7 @@ This repository contains the full source code for the site, which is hosted on G
 / (root)
 ├── index.html # Main website page
 ├── assets/ # Images, icons, and other media
+├── LICENSE # The repository license file
 └── README.md # This file
 
 ---
@@ -37,4 +38,4 @@ The site is hosted via GitHub Pages:
 https://zakdev12312.github.io/ClearTech
 (Soon to be on a subdomain)
    
-*ClearTech by Vectura One*
+*ClearTech, by Vectura One*
