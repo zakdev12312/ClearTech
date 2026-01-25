@@ -27,7 +27,7 @@ function App() {
             className="inline-flex items-center gap-2 text-lg text-[#7ba5c9] hover:text-[#9ac0dc] transition-colors animated-underline"
           >
             <Mail size={20} />
-            Get in touch
+            Get in touch: cleartech@vecturaone.com
           </a>
         </section>
 
